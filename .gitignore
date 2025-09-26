@@ -1,0 +1,5 @@
+# PowerShell
+*.log
+*.tmp
+# VS Code
+.vscode/
