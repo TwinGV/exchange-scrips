@@ -103,8 +103,8 @@ Run the script from PowerShell 7.4 in a directory where you have write permissio
   - Contains `PrimarySmtpAddress` of selected mailboxes (or all if none selected), one per line.
   - Example:
     ```
-    user1@volgatransstroy.ru
-    user2@volgatransstroy.ru
+    user1@company.com
+    user2@company.com
     ```
 
 - **OldMailboxesReport.csv**:
@@ -113,8 +113,8 @@ Run the script from PowerShell 7.4 in a directory where you have write permissio
   - Example:
     ```
     "Name","PrimarySmtpAddress","Identity","ADDisabled","DisableDate","LastLogonTimestamp","WhenChanged","AccountExpirationDate","HiddenFromGAL"
-    "User1","user1@volgatransstroy.ru","User1","True","2024-01-15","2024-01-10","2024-01-15",,"True"
-    "User2","user2@volgatransstroy.ru","User2","True","2023-12-20",,"2023-12-20","2023-12-20","True"
+    "User1","user1@company.com","User1","True","2024-01-15","2024-01-10","2024-01-15",,"True"
+    "User2","user2@company.com","User2","True","2023-12-20",,"2023-12-20","2023-12-20","True"
     ```
 
 ## Troubleshooting
@@ -147,7 +147,7 @@ Run the script from PowerShell 7.4 in a directory where you have write permissio
     # In Get-LastLogon function, replace:
     $dcs = Get-ADDomainController -Filter *
     # With:
-    $dcs = Get-ADDomainController -Identity "specific-dc.volgatransstroy.ru"
+    $dcs = Get-ADDomainController -Identity "specific-dc.company.com"
     ```
 
 - **File write errors**:
@@ -221,11 +221,11 @@ This project is licensed under the MIT License.
 
 - **listEmails.txt**:
   ```
-  user1@volgatransstroy.ru
-  user2@volgatransstroy.ru
+  user1@company.com
+  user2@company.com
   ```
 - **OldMailboxesReport.csv**:
   ```
   "Name","PrimarySmtpAddress","Identity","ADDisabled","DisableDate","LastLogonTimestamp","WhenChanged","AccountExpirationDate","HiddenFromGAL"
-  "User1","user1@volgatransstroy.ru","User1","True","2024-01-15","2024-01-10","2024-01-15",,"True"
+  "User1","user1@company.com","User1","True","2024-01-15","2024-01-10","2024-01-15",,"True"
   ```
